@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Inter", "Noto Sans Tamil", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    background-color: #ffffff;
+    color: #1f2937;
+    font-weight: 400;
+  }
+
+  .font-mono-tabular,
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  header,
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}

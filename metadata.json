@@ -1,0 +1,6 @@
+{
+  "name": "ZERRA — Smart Nutrients. Better Growth.",
+  "description": "AI-Based Soil Nutrient Analysis and Smart Fertilizer Recommendation System for identifying NPK deficiencies and selecting crop-specific fertilizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
